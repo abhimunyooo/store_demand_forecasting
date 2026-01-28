@@ -1,0 +1,16 @@
+{
+    "features": [
+        "lag_1",
+        "lag_7",
+        "lag_14",
+        "rolling_7_mean",
+        "rolling_14_mean",
+        "rolling_7_std",
+        "avg_price",
+        "total_discount",
+        "dow",
+        "month"
+    ],
+    "target": "future_7d_demand",
+    "lead_time_days": 7
+}
